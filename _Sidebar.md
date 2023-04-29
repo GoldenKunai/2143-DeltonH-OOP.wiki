@@ -1,0 +1,4 @@
+- Each term will have as follows: 
+-> A definition on the term 
+-> A code example some being in great detail if needed, for example a class example is going to be longer than a member variable.
+-> Lastly, a picture which in some way relates to the term but may also relate to other terms as well. 
